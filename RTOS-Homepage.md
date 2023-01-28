@@ -1,0 +1,1 @@
+This directory contains information regarding to the Real Time Operating System loaded on all the custom PCBs.
